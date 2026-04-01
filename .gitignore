@@ -1,0 +1,12 @@
+# Java build output
+bin/
+*.class
+
+# Eclipse / IDE files
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
